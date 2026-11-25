@@ -1,6 +1,6 @@
 {
   "version": "62935ec5158f9e8073bcc62df909bc4ececf5148",
-  "createdAt": "2026-11-25T03:20:25.311Z",
+  "createdAt": "2026-11-25T03:23:50.058Z",
   "files": [
     {
       "path": "_astro/BaseLayout.astro_astro_type_script_index_0_lang.CVXe1XxB.js",
@@ -219,8 +219,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "876d2804b17579f340fcc8eed38e99e02eb985441efe9fe28ee143d24c6e25d8",
-      "size": 56149
+      "sha256": "b130d64a9ec15206db880a56c1887bd1b5dcd53407c40dfbc6f88b2e6ec15cde",
+      "size": 56142
     },
     {
       "path": "og-image.webp",
