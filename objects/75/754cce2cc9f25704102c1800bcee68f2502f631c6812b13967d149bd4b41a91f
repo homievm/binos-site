@@ -1,0 +1,24 @@
+Options -Indexes
+DirectoryIndex index.html
+Header always set Content-Security-Policy "upgrade-insecure-requests"
+
+RewriteEngine On
+RewriteRule ^\.well-known/ - [L]
+
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]
+
+RewriteCond %{HTTP_HOST} ^binosrepairservices\.com$ [NC]
+RewriteRule ^ https://www.binosrepairservices.com%{REQUEST_URI} [L,R=301,NE]
+
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ / [L,R=301,NE]
+RewriteRule ^services\.html$ /#services [L,R=301,NE]
+RewriteRule ^who-we-are\.html$ /#about [L,R=301,NE]
+RewriteRule ^gallery\.html$ /#work [L,R=301,NE]
+RewriteRule ^videos\.html$ /#work [L,R=301,NE]
+RewriteRule ^contacts\.php$ /#contact [L,R=301,NE]
+RewriteRule ^reviews\.php$ /#reviews [L,R=301,NE]
+RewriteRule ^covid-19\.html$ / [L,R=301,NE]
+RewriteRule ^sitemap\.xml$ /sitemap-index.xml [L,R=301]
+RewriteRule ^prueba(/.*)?$ / [L,R=301]
